@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💐</text></svg>">
+    <title>Creart Decorações | Portfólio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.2/simple-lightbox.min.css">
+</head>
+<body>
+
+    <header id="main-header" class="main-header">
+        <div class="container header-content">
+            <div class="logo">Creart<span>.ref</span></div>
+            <nav class="desktop-nav">
+                <a href="#hero-section">Início</a>
+                <a href="#gallery-anchor">Galeria</a>
+                <a href="https://wa.me/5511982962173" target="_blank" class="btn-nav">
+                    <i class="fab fa-whatsapp"></i> Falar com Creuzeli
+                </a>
+            </nav>
+            <button id="clear-favorites" class="btn-clear hidden">
+                <i class="fas fa-trash"></i> Limpar Pasta
+            </button>
+        </div>
+    </header>
+
+    <section id="hero-section" class="hero">
+        <div class="hero-carousel" id="hero-carousel">
+            <div class="slide" style="background-image: url(./img/noivoshero.png);"></div>
+            <div class="slide" style="background-image: url(./img/aliancashero.png);"></div>
+            <div class="slide" style="background-image: url(./img/noivapaihero.png);"></div>
+        </div>
+        <div class="hero-overlay-content">
+            <h1 class="hero-title">Creart Decorações</h1>
+            <p class="hero-subtitle">Salve suas inspirações favoritas e monte o casamento dos sonhos.</p>
+            <button id="hero-cta" class="btn-primary">Ver Galeria</button>
+        </div>
+    </section>
+
+    <div id="gallery-anchor"></div>
+
+    <nav class="filter-bar sticky-filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="igreja">Igreja</button>
+        <button class="filter-btn" data-filter="campo">Corredor</button>
+        <button class="filter-btn" data-filter="buque">Buquês</button>
+    </nav>
+
+    <main class="gallery-container">
+        <div class="masonry-grid gallery" id="gallery-grid"></div>
+        <div id="loader" class="loader-box">
+            <i class="fas fa-circle-notch fa-spin"></i> Carregando...
+        </div>
+        <div id="end-message" class="end-message" style="display: none;">
+            <p>Você viu todas as referências ✨</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Creart Decorações</div>
+            <p>© 2026 • São Paulo</p>
+            <p>Desenvolvido por <a href="https://anajuliatorianipessoa.vercel.app/" style="color:#E6B800">AJ</a></p>
+        </div>
+    </footer>
+
+    <div id="my-folder-fab" class="folder-float hidden">
+        <span class="badge" id="folder-count">0</span>
+        <i class="fas fa-heart"></i>
+        <span class="label">Minha Pasta</span>
+    </div>
+
+    <a href="https://wa.me/5511982962173" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script> new window.VLibras().Widget('https://vlibras.gov.br/app'); </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.2/simple-lightbox.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
